@@ -1,0 +1,3 @@
+These overlays have been designed to work with the Special 4 (TI-83 Legacy) palette, and may not look right if used with another palette. To change the palette, set GB Colorization to internal and select Special 4 (TI-83 Legacy) palette in Core Options.
+
+Additionally, the colors of the pixel transparency shader version have been altered slightly to match the effect on the colors when that shader is applied. If you do apply the shader, I recommend setting the shadow offset x and y parameters to 1 or even 0.5 (default is 3).
